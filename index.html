@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TPC: Tanyuki Programmers Community</title>
+<meta name="description" content="TPC is an open community for people who love to code. Learn, build and grow together.">
+<link rel="icon" href="https://raw.githubusercontent.com/fructose15/tpc/refs/heads/main/logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700;800&family=Be+Vietnam+Pro:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#fffcf3;--text:#2e1a0c;--head:#743e17;--link:#a40000;--line:#d48035;--band:#fbe9b0}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d120a;--text:#f8ecd9;--head:#efbf2e;--link:#ff9a82;--line:#8a5524;--band:#32200f}}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{background:var(--bg);color:var(--text);font:17px/1.65 "Be Vietnam Pro",system-ui,sans-serif}
+.wrap{max-width:1040px;margin:auto;padding:0 24px}
+h1,h2,h3{font-family:"Baloo 2",system-ui,sans-serif;color:var(--head);line-height:1.15}
+h1{font-size:clamp(2.6rem,7vw,4.6rem);font-weight:800}
+h2{font-size:2rem;margin-bottom:20px}
+h3{font-size:1.3rem}
+a{color:var(--link);font-weight:600}
+a:focus-visible{outline:3px solid var(--line);outline-offset:3px}
+header{display:flex;flex-wrap:wrap;gap:16px;justify-content:space-between;align-items:center;padding-top:20px;padding-bottom:20px}
+.brand{display:flex;align-items:center;gap:10px;color:var(--head);text-decoration:none;font:800 1.5rem "Baloo 2",system-ui,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:20px}
+.hero{display:grid;grid-template-columns:1.3fr 1fr;gap:40px;align-items:center;padding-top:40px;padding-bottom:72px}
+.hero p{font-size:1.15rem;margin:18px 0 28px;max-width:34em}
+.hero img{width:100%;height:auto}
+.buttons{display:flex;flex-wrap:wrap;gap:12px}
+.btn{padding:11px 22px;border-radius:40px;border:2px solid #a40000;text-decoration:none}
+.btn.main{background:#a40000;color:#fff}
+section{padding:56px 0}
+.band{background:var(--band)}
+.list{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:0 40px}
+.list div{border-top:2px solid var(--line);padding:16px 0 24px}
+ol,ul{padding-left:1.3em}
+li{margin-bottom:10px}
+p{max-width:65ch}
+footer{padding:40px 0;border-top:2px solid var(--line)}
+@media (max-width:720px){.hero{grid-template-columns:1fr}.hero img{max-width:320px;margin:auto;order:-1}}
+</style>
+</head>
+<body>
+<header class="wrap">
+  <a class="brand" href="#"><img src="https://raw.githubusercontent.com/fructose15/tpc/refs/heads/main/logo.png" alt="" width="44" height="44">TPC</a>
+  <nav><a href="#about">About</a><a href="#activities">Activities</a><a href="#join">Join us</a></nav>
+</header>
+<main>
+  <div class="wrap hero">
+    <div>
+      <h1>Tanyuki Programmers Community</h1>
+      <p>Learn together. Build together. Grow together. From your first <code>Hello, World!</code> to production systems, you’re welcome here.</p>
+      <div class="buttons">
+        <a class="btn main" href="https://discord.gg/F4UPAekJkM">Join our Discord</a>
+        <a class="btn" href="https://www.facebook.com/groups/1208964875408056">Facebook group</a>
+        <a class="btn" href="https://www.youtube.com/@tpc.tanyuki/community">YouTube</a>
+      </div>
+    </div>
+    <img src="https://raw.githubusercontent.com/fructose15/tpc/refs/heads/main/mascot.png" alt="TPC mascot: a round character with a red star and a conical hat">
+  </div>
+
+  <section id="about" class="band">
+    <div class="wrap">
+      <h2>About us</h2>
+      <p>TPC is an open community for people who love to code. We share knowledge, work on real projects and support one another. We value curiosity, sharing, respect and action.</p>
+    </div>
+  </section>
+
+  <section id="activities">
+    <div class="wrap">
+      <h2>What we do</h2>
+      <div class="list">
+        <div><h3>Discussions</h3><p>Chats about code, tools and tech careers.</p></div>
+        <div><h3>Open-source projects</h3><p>Gain real experience by building with other members.</p></div>
+        <div><h3>Tech talks</h3><p>Present what you know or what you’re exploring.</p></div>
+        <div><h3>Code reviews</h3><p>Get constructive feedback on your code.</p></div>
+        <div><h3>Coding challenges</h3><p>Friendly contests and mini hackathons.</p></div>
+        <div><h3>Mentorship</h3><p>Experienced members guide newcomers.</p></div>
+      </div>
+      <p>Our interests include web, mobile, DevOps, cloud, Linux, data, AI, game development, security and algorithms.</p>
+    </div>
+  </section>
+
+  <section id="join" class="band">
+    <div class="wrap">
+      <h2>Join us</h2>
+      <ol>
+        <li>Join our <a href="https://discord.gg/F4UPAekJkM">Discord server</a>.</li>
+        <li>Read the <a href="https://github.com/fructose15/tpc#code-of-conduct">Code of Conduct</a>.</li>
+        <li>Introduce yourself and tell us what you want to learn.</li>
+        <li>Ask questions, help others and join our activities.</li>
+      </ol>
+    </div>
+  </section>
+</main>
+<footer>
+  <div class="wrap">
+    <p>Made with ❤️ by the Tanyuki Programmers Community. Find us on <a href="https://github.com/fructose15/tpc">GitHub</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
