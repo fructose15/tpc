@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fructose15/tpc/refs/heads/main/logo.png" alt="TPC logo" width="160">
+<img src="logo.png" alt="TPC logo" width="160">
 
 # TPC — Tanyuki Programmers Community
 
@@ -10,7 +10,7 @@
 ![Beginners Friendly](https://img.shields.io/badge/beginners-friendly-blue)
 ![License: MIT](https://img.shields.io/badge/license-MIT-lightgrey)
 
-[Discord](https://discord.gg/F4UPAekJkM) · [Facebook Group](https://www.facebook.com/groups/1208964875408056) · [YouTube](https://www.youtube.com/@tpc.tanyuki/community)
+[Discord](https://discord.gg/F4UPAekJkM) · [Facebook Group](https://www.facebook.com/groups/1208964875408056) · [YouTube](https://www.youtube.com/@tpc.tanyuki/community) · [Reddit](https://www.reddit.com/r/tanyukitpc)
 
 </div>
 
@@ -45,11 +45,11 @@ Our mission is to create a friendly space where developers can share knowledge, 
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/fructose15/tpc/refs/heads/main/mascot.png" alt="Tanyuki" width="240">
+<img src="mascot.png" alt="TPC mascot wearing a conical hat" width="240">
 
 </div>
 
-Mascot name: Tanyuki
+Meet the TPC mascot: a round little character bearing our logo's red star, with big eyes and a *nón lá* (Vietnamese conical hat).
 
 ## Connect With Us
 
@@ -58,6 +58,7 @@ Mascot name: Tanyuki
 | Discord | Real-time chat, help, and discussions | [Join the server](https://discord.gg/F4UPAekJkM) |
 | Facebook | Community posts and announcements | [Join the group](https://www.facebook.com/groups/1208964875408056) |
 | YouTube | Updates from our YouTube community | [Visit TPC on YouTube](https://www.youtube.com/@tpc.tanyuki/community) |
+| Reddit | Community posts and discussions | [Visit r/tanyukitpc](https://www.reddit.com/r/tanyukitpc) |
 
 ## What We Do
 
