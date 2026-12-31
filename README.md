@@ -24,7 +24,6 @@
 - [What We Do](#what-we-do)
 - [Areas of Interest](#areas-of-interest)
 - [Getting Started](#getting-started)
-- [Contributing](#contributing)
 - [Code of Conduct](#code-of-conduct)
 - [Asking for Help](#asking-for-help)
 - [License](#license)
